@@ -10,7 +10,7 @@
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-An intelligent, full-stack AI-powered interview preparation platform designed to deliver realistic, personalized technical and behavioral interview simulations using Google Gemini 2.5 Flash. The system dynamically generates context-aware interview questions, interprets and evaluates candidate responses, and provides tailored, actionable feedback through AI-driven performance assessment. By identifying knowledge gaps, evaluating response quality, and highlighting opportunities for improvement, the platform enables candidates to refine their technical competencies, strengthen their communication skills, and develop greater confidence for real-world recruitment processes.
+An intelligent, full-stack AI-powered mock interview platform that delivers realistic technical and behavioral interview simulations using Google Gemini 2.5 Flash. The platform intelligently generates role-relevant, context-aware questions, evaluates candidate responses, and provides personalized, actionable feedback on answer quality, technical accuracy, and communication effectiveness. Through AI-driven response analysis, it identifies knowledge gaps, highlights areas for improvement, and offers targeted insights to help candidates refine their interview performance and prepare confidently for real-world recruitment.
 ---
 
 ## 📌 Project Overview
