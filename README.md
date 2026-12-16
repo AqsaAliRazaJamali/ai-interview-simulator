@@ -12,7 +12,7 @@
 
 ---
 
-An intelligent, full-stack AI-powered mock interview platform that simulates real-world technical and behavioral interviews using Google Gemini 2.5 Flash. It leverages AI to generate context-aware interview questions, evaluate candidate responses, and deliver personalized, actionable feedback through intelligent performance analysis. By assessing response quality, identifying knowledge gaps, and highlighting areas for improvement, the platform provides candidates with meaningful insights to refine their interview techniques, strengthen their technical and communication skills, and enhance their confidence and readiness for real-world recruitment.
+An advanced, full-stack AI-driven interview simulation platform powered by Google Gemini 2.5 Flash, designed to replicate real-world technical and behavioral interview experiences. It intelligently generates role-relevant, context-aware interview questions, analyzes candidate responses, and delivers comprehensive, personalized feedback through AI-driven performance evaluation. By assessing response relevance, technical accuracy, and answer quality, the platform identifies knowledge gaps, pinpoints areas for improvement, and provides actionable insights to help candidates refine their interview approach, strengthen their competencies, and achieve greater confidence and preparedness for professional recruitment.
 
 ---
 
