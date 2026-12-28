@@ -12,7 +12,11 @@
 
 ---
 
-An advanced, full-stack AI-powered interview preparation platform leveraging Google Gemini 2.5 Flash to deliver realistic, interactive technical and behavioral interview simulations. The platform intelligently generates context-aware, role-specific interview questions and facilitates structured interview sessions that closely mirror real-world hiring scenarios. Using AI-driven response evaluation, it assesses candidates across multiple dimensions, including technical accuracy, conceptual understanding, answer relevance, depth of knowledge, and communication skills. It then delivers comprehensive, personalized feedback that highlights individual strengths, uncovers knowledge gaps, identifies areas requiring improvement, and provides actionable recommendations for enhancing interview performance. By integrating intelligent question generation, real-time conversational interaction, and multidimensional performance assessment, the platform creates a practical and adaptive environment that enables candidates to evaluate their competencies, strengthen their interview skills, and approach real-world recruitment processes with greater confidence and preparedness.
+An advanced, full-stack, AI-powered interview preparation platform leveraging Google Gemini 2.5 Flash to deliver realistic and interactive technical and behavioral interview simulations. The platform intelligently generates context-aware, role-specific interview questions and facilitates structured interview sessions that closely replicate real-world hiring scenarios.
+
+Through AI-driven response evaluation, it assesses candidates across multiple dimensions, including technical accuracy, conceptual understanding, answer relevance, depth of knowledge, and communication skills. It subsequently provides comprehensive, personalized feedback that highlights individual strengths, identifies knowledge gaps and areas for improvement, and offers actionable recommendations to enhance interview performance.
+
+By integrating intelligent question generation, real-time conversational interaction, and multidimensional performance assessment, the platform establishes a practical and adaptive learning environment where candidates can evaluate their competencies, strengthen their interviewing skills, and approach real-world recruitment processes with greater confidence and preparedness.
 
 ---
 
